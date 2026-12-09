@@ -1,20 +1,20 @@
 {
-  "name": "flake8_import_order",
-  "package": "flake8_import_order",
-  "version": "1.0.0",
-  "title": "مكتبة flake8_import_order — مكتبة flake8_import_order للغة APL للغة APL",
-  "description": "مكتبة flake8_import_order للغة APL. كلمات عربية للغة APL تلف حزمة flake8_import_order.",
-  "entry": "flake8_import_order_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "flake8_import_order"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "flake8_import_order"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-flake8_import_order"
+ "name": "flake8_import_order",
+ "package": "flake8_import_order",
+ "version": "1.0.0",
+ "title": "مكتبة flake8_import_order للغة APL",
+ "description": "مكتبة flake8_import_order للغة APL. كلمات عربية للغة APL تلف حزمة flake8_import_order.",
+ "entry": "flake8_import_order_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "flake8_import_order"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "flake8_import_order"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-flake8_import_order"
 }
